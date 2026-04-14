@@ -1,6 +1,6 @@
 name: discord_app_reporter
 description: A robust, generic Discord webhook reporter for tracking app installs, updates, and global unhandled crashes effortlessly.
-version: 1.0.2
+version: 1.0.3
 homepage: https://github.com/ThieuTranCuong2509/discord_app_reporter
 
 environment:
